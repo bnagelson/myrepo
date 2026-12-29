@@ -1,3 +1,4 @@
 ﻿record_id,table,attribute,old_value,new_ value,date_entered,person,reason
 P000000001,plot,inventory_type,PT,I,20261229,BN,Test
 P000000002,plot,canopy_cover,56,60,20261229,BN,Test
+P000000003,plot,canopy_cover,70,60,20261229,BN,Test
